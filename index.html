@@ -38,13 +38,16 @@
       </a>
       <nav class="nav-links" aria-label="Main">
         <a href="#features">Features</a>
-        <a href="#print">Printing</a>
         <a href="#touch">Touch</a>
+        <a href="#print">Printing</a>
         <a href="#privacy">Privacy</a>
         <a href="#faq">FAQ</a>
         <a href="https://github.com/DibsCodes/chalkd" class="gh">GitHub</a>
       </nav>
-      <a class="btn btn-sm" href="#download">Download free</a>
+      <div class="nav-actions">
+        <a class="btn btn-sm btn-ghost" href="https://dibscodes.github.io/chalkd-webview/"><span>View<span class="nav-more"> a board</span></span></a>
+        <a class="btn btn-sm" href="#download"><span>Download<span class="nav-more"> free</span></span></a>
+      </div>
     </div>
   </header>
 
@@ -52,11 +55,6 @@
     <!-- Hero -->
     <section class="hero">
       <div class="wrap hero-copy">
-        <a class="announce" href="https://dibscodes.github.io/chalkd-webview/">
-          <span class="announce-tag">New</span>
-          <span>View boards in your browser with Chalkd Viewer</span>
-          <span class="announce-arrow" aria-hidden="true">→</span>
-        </a>
         <p class="eyebrow">Free &amp; open source · Windows and Linux</p>
         <h1>Your classroom whiteboard, <mark>minus the clutter.</mark></h1>
         <p class="lede">Chalkd is a whiteboard app for the touchscreen at the front of your room. Write with a finger, mark up any worksheet, and find every board right where you left it for the next class.</p>
@@ -185,6 +183,58 @@
       </div>
     </section>
 
+    <!-- Touch -->
+    <section class="touch" id="touch">
+      <div class="wrap section-head">
+        <p class="eyebrow eyebrow-light">Touch</p>
+        <h2 class="section-title">Made for fingers, not a mouse</h2>
+        <p class="section-lede">You won’t have to walk back to the laptop. Chalkd knows how many fingers are on the board and does the right thing.</p>
+      </div>
+      <div class="wrap gestures">
+        <article class="gesture">
+          <svg viewBox="0 0 200 120" aria-hidden="true">
+            <path class="ink" d="M24 82 C 44 40, 60 40, 70 70 S 100 96, 116 58 S 150 30, 164 52"/>
+            <circle class="finger" cx="164" cy="52" r="11"/>
+          </svg>
+          <h3>One finger writes</h3>
+          <p>with whatever pen or highlighter you picked.</p>
+        </article>
+        <article class="gesture">
+          <svg viewBox="0 0 200 120" aria-hidden="true">
+            <path class="trail" d="M60 82 L 120 52 M76 96 L 136 66"/>
+            <circle class="finger" cx="124" cy="50" r="11"/>
+            <circle class="finger" cx="140" cy="66" r="11"/>
+            <path class="arrow" d="M150 30 L 172 20 M 162 16 L 172 20 L 166 30"/>
+          </svg>
+          <h3>Two fingers move the board</h3>
+          <p>Flick it and the board glides to a stop.</p>
+        </article>
+        <article class="gesture">
+          <svg viewBox="0 0 200 120" aria-hidden="true">
+            <path class="ink" d="M20 66 C 40 40, 52 40, 64 62"/>
+            <path class="ink" d="M140 62 C 152 84, 168 84, 182 58"/>
+            <circle class="finger" cx="88" cy="58" r="10"/>
+            <circle class="finger" cx="106" cy="50" r="10"/>
+            <circle class="finger" cx="122" cy="62" r="10"/>
+          </svg>
+          <h3>Three fingers erase</h3>
+          <p>whatever tool is selected. Circle some ink, then tap inside the loop to clear it all.</p>
+        </article>
+        <article class="gesture">
+          <svg viewBox="0 0 200 120" aria-hidden="true">
+            <circle class="finger" cx="70" cy="50" r="9"/>
+            <circle class="finger" cx="76" cy="72" r="9"/>
+            <circle class="finger" cx="130" cy="50" r="9"/>
+            <circle class="finger" cx="124" cy="72" r="9"/>
+            <path class="arrow" d="M50 61 L 24 61 M 32 53 L 24 61 L 32 69 M150 61 L 176 61 M 168 53 L 176 61 L 168 69"/>
+          </svg>
+          <h3>Four fingers zoom</h3>
+          <p>Two on each hand. Spread them to zoom in, bring them together to zoom out.</p>
+        </article>
+      </div>
+      <p class="wrap touch-foot">Prefer two fingers to erase? Swap them in Settings. Palm rejection and ink smoothing are there too, and a mouse, trackpad, or pen tablet works just as well.</p>
+    </section>
+
     <!-- Print to Chalkd -->
     <section class="print" id="print">
       <div class="wrap section-head">
@@ -240,58 +290,6 @@
           </div>
         </dl>
       </div>
-    </section>
-
-    <!-- Touch -->
-    <section class="touch" id="touch">
-      <div class="wrap section-head">
-        <p class="eyebrow eyebrow-light">Touch</p>
-        <h2 class="section-title">Made for fingers, not a mouse</h2>
-        <p class="section-lede">You won’t have to walk back to the laptop. Chalkd knows how many fingers are on the board and does the right thing.</p>
-      </div>
-      <div class="wrap gestures">
-        <article class="gesture">
-          <svg viewBox="0 0 200 120" aria-hidden="true">
-            <path class="ink" d="M24 82 C 44 40, 60 40, 70 70 S 100 96, 116 58 S 150 30, 164 52"/>
-            <circle class="finger" cx="164" cy="52" r="11"/>
-          </svg>
-          <h3>One finger writes</h3>
-          <p>with whatever pen or highlighter you picked.</p>
-        </article>
-        <article class="gesture">
-          <svg viewBox="0 0 200 120" aria-hidden="true">
-            <path class="trail" d="M60 82 L 120 52 M76 96 L 136 66"/>
-            <circle class="finger" cx="124" cy="50" r="11"/>
-            <circle class="finger" cx="140" cy="66" r="11"/>
-            <path class="arrow" d="M150 30 L 172 20 M 162 16 L 172 20 L 166 30"/>
-          </svg>
-          <h3>Two fingers move the board</h3>
-          <p>Flick it and the board glides to a stop.</p>
-        </article>
-        <article class="gesture">
-          <svg viewBox="0 0 200 120" aria-hidden="true">
-            <path class="ink" d="M20 66 C 40 40, 52 40, 64 62"/>
-            <path class="ink" d="M140 62 C 152 84, 168 84, 182 58"/>
-            <circle class="finger" cx="88" cy="58" r="10"/>
-            <circle class="finger" cx="106" cy="50" r="10"/>
-            <circle class="finger" cx="122" cy="62" r="10"/>
-          </svg>
-          <h3>Three fingers erase</h3>
-          <p>whatever tool is selected. Circle some ink, then tap inside the loop to clear it all.</p>
-        </article>
-        <article class="gesture">
-          <svg viewBox="0 0 200 120" aria-hidden="true">
-            <circle class="finger" cx="70" cy="50" r="9"/>
-            <circle class="finger" cx="76" cy="72" r="9"/>
-            <circle class="finger" cx="130" cy="50" r="9"/>
-            <circle class="finger" cx="124" cy="72" r="9"/>
-            <path class="arrow" d="M50 61 L 24 61 M 32 53 L 24 61 L 32 69 M150 61 L 176 61 M 168 53 L 176 61 L 168 69"/>
-          </svg>
-          <h3>Four fingers zoom</h3>
-          <p>Two on each hand. Spread them to zoom in, bring them together to zoom out.</p>
-        </article>
-      </div>
-      <p class="wrap touch-foot">Prefer two fingers to erase? Swap them in Settings. Palm rejection and ink smoothing are there too, and a mouse, trackpad, or pen tablet works just as well.</p>
     </section>
 
     <!-- Feature cards -->
