@@ -22,7 +22,7 @@ Then open http://localhost:8000.
 | `img/screens/` | Screenshots of Chalkd (WebP) |
 | `img/og-image.png` | 1200×630 image for link previews |
 | `fonts/` | Self-hosted Fraunces, Inter and Caveat (SIL Open Font License, see `fonts/LICENSE-*.txt`) |
-| `_headers` | Cache and security headers for Cloudflare Pages or Netlify |
+| `_headers` | Cache and security headers for Cloudflare |
 
 ## Screenshots
 
@@ -34,4 +34,6 @@ The download buttons link to the 1.4.0 files and `js/main.js` swaps in the lates
 
 ## Hosting
 
-Served by GitHub Pages from `main` at https://dibscodes.github.io/chalkd-site/. Every push to `main` redeploys it. If the site moves to its own domain, update `canonical`, `og:url` and `og:image` in `index.html`.
+Served by Cloudflare Workers at https://chalkd.dibsforge.com. Every push to `main` redeploys it with `npx wrangler deploy`, which reads `wrangler.jsonc`; `.assetsignore` lists the files that aren't part of the site.
+
+GitHub Pages still serves the old address, https://dibscodes.github.io/chalkd-site/, from the same files. A script at the top of `index.html` sends visitors from there to the new one. If the site moves again, update that script and `canonical`, `og:url` and `og:image` in `index.html`.
