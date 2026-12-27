@@ -1,0 +1,7 @@
+{
+  // Cloudflare Workers serves this folder as it is; there's no build step.
+  // .assetsignore lists what isn't part of the website.
+  "name": "chalkd-site",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "." }
+}
