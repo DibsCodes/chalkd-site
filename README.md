@@ -19,18 +19,18 @@ Then open http://localhost:8000.
 | `index.html` | The whole page |
 | `css/style.css` | Styles (colors match the app: slate, cream, chalkboard green, pen blue) |
 | `js/main.js` | Sticky-nav border and latest-release download links |
-| `img/screens/` | Screenshots of Chalkd 1.3.0 (WebP) |
+| `img/screens/` | Screenshots of Chalkd (WebP) |
 | `img/og-image.png` | 1200×630 image for link previews |
 | `fonts/` | Self-hosted Fraunces, Inter and Caveat (SIL Open Font License, see `fonts/LICENSE-*.txt`) |
 | `_headers` | Cache and security headers for Cloudflare Pages or Netlify |
 
 ## Screenshots
 
-The screenshots come from the real app (the 1.3.0 build), driven over the Chrome DevTools protocol in a throwaway library, so no real boards were used. The handwriting is a single-stroke font drawn as pen strokes.
+The screenshots come from the real app (1.3.0; `class-notes-*` and `export` are 1.4.0), driven over the Chrome DevTools protocol in a throwaway library, so no real boards were used. `class-notes-page.webp` is the PDF that board exports with "Imported pages". The handwriting is a single-stroke font drawn as pen strokes.
 
 ## Releases
 
-The download buttons link to the 1.3.0 files and `js/main.js` swaps in the latest release's files when the page loads, so a new release doesn't need a site change. If release file names change pattern, update `ASSETS` in `js/main.js`.
+The download buttons link to the 1.4.0 files and `js/main.js` swaps in the latest release's files when the page loads, so a new release doesn't need a site change. If release file names change pattern, update `ASSETS` in `js/main.js`.
 
 ## Hosting
 

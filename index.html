@@ -127,7 +127,30 @@
         </figure>
       </div>
 
-      <div class="wrap row row-flip">
+      <div class="wrap row row-flip" id="class-notes">
+        <div class="row-copy">
+          <h3>Class notes, minus the scratch work</h3>
+          <p>Fill in your guided notes on the board, and put side problems and reminders anywhere around the page. When you export, choose <em>Imported pages</em>: you get your original file back as a PDF with your writing on it, and nothing from outside the page.</p>
+          <ul class="list">
+            <li>One PDF page for each page of the original, at the same size</li>
+            <li>Works with anything you print to Chalkd and any PDF you import</li>
+            <li>Ready to print, or to post for whoever was absent</li>
+          </ul>
+        </div>
+        <div class="pair">
+          <figure class="shot">
+            <img src="img/screens/class-notes-1920.webp"
+                 srcset="img/screens/class-notes-960.webp 960w, img/screens/class-notes-1920.webp 1920w"
+                 sizes="(max-width: 900px) 94vw, 640px" width="1920" height="1200" loading="lazy"
+                 alt="A Newton’s Second Law guided notes page open in Chalkd with the blanks filled in by hand. Beside the page, the teacher has worked an extra problem and written a reminder about tomorrow’s lab.">
+          </figure>
+          <img class="sheet" src="img/screens/class-notes-page.webp" width="640" height="829" loading="lazy"
+               alt="The exported PDF: just the guided notes page with the handwritten answers. The extra problem and the reminder are gone.">
+          <p class="note note-c" aria-hidden="true">what your class gets <svg viewBox="0 0 60 40"><path d="M2 24 C 18 34, 36 32, 54 18 M 42 14 L 54 18 L 48 30"/></svg></p>
+        </div>
+      </div>
+
+      <div class="wrap row">
         <div class="row-copy">
           <h3>A notebook for every class</h3>
           <p>Keep a notebook for each period or subject and a board for each lesson. Everything saves as you write, and the board you were last on opens when you start Chalkd.</p>
@@ -143,7 +166,7 @@
         </figure>
       </div>
 
-      <div class="wrap row">
+      <div class="wrap row row-flip">
         <div class="row-copy">
           <h3>Chalkboard, graph paper, or lined</h3>
           <p>Give each board the background that fits the lesson: six colors, including chalkboard green, with blank, dot, grid, or lined patterns. Make any look the default for new boards.</p>
@@ -295,10 +318,10 @@
         </article>
         <article class="card">
           <img src="img/screens/export.webp" width="960" height="720" loading="lazy"
-               alt="The Export dialog with choices for PDF or PNG, one page or printable pages, and whether to include the board background.">
+               alt="The Export dialog with choices for PDF or PNG, one page, printable pages or imported pages, and whether to include the board background.">
           <div class="card-body">
             <h3>Notes for absent students</h3>
-            <p>Export a board as a PDF or picture to post for your class. Choose one page that fits everything, or printable Letter or A4 pages.</p>
+            <p>Export a board as a PDF or picture to post for your class. Choose one page that fits everything, printable Letter or A4 pages, or <a href="#class-notes">just the pages you imported</a>.</p>
           </div>
         </article>
         <article class="card">
@@ -385,22 +408,22 @@
       <div class="wrap section-head">
         <p class="eyebrow eyebrow-light">Download</p>
         <h2 class="section-title">Get Chalkd for your classroom</h2>
-        <p class="section-lede">Free forever. Latest version: <span data-version>1.3.0</span>.</p>
+        <p class="section-lede">Free forever. Latest version: <span data-version>1.4.0</span>.</p>
       </div>
       <div class="wrap dl-grid">
         <article class="dl">
           <h3>Windows</h3>
           <p class="dl-sub">Windows 10 or 11, 64-bit</p>
-          <a class="btn btn-lg btn-light" data-asset="setup" href="https://github.com/DibsCodes/chalkd/releases/download/v1.3.0/Chalkd-1.3.0-Setup.exe">Download installer</a>
+          <a class="btn btn-lg btn-light" data-asset="setup" href="https://github.com/DibsCodes/chalkd/releases/download/v1.4.0/Chalkd-1.4.0-Setup.exe">Download installer</a>
           <p class="dl-note">Installs for you alone, with no admin rights needed. The installer isn’t signed yet, so if Windows says “Windows protected your PC”, choose <em>More info › Run anyway</em>.</p>
-          <p class="dl-note"><a data-asset="zip" href="https://github.com/DibsCodes/chalkd/releases/download/v1.3.0/Chalkd-win32-x64-1.3.0.zip">Portable .zip</a> (no install; Print to Chalkd needs the installer)</p>
+          <p class="dl-note"><a data-asset="zip" href="https://github.com/DibsCodes/chalkd/releases/download/v1.4.0/Chalkd-win32-x64-1.4.0.zip">Portable .zip</a> (no install; Print to Chalkd needs the installer)</p>
         </article>
         <article class="dl">
           <h3>Linux</h3>
           <p class="dl-sub">Arch Linux and Omarchy</p>
-          <a class="btn btn-lg btn-light" data-asset="arch" href="https://github.com/DibsCodes/chalkd/releases/download/v1.3.0/chalkd-1.3.0-1-x86_64.pkg.tar.zst">Download package</a>
+          <a class="btn btn-lg btn-light" data-asset="arch" href="https://github.com/DibsCodes/chalkd/releases/download/v1.4.0/chalkd-1.4.0-1-x86_64.pkg.tar.zst">Download package</a>
           <p class="dl-note">Then install it:</p>
-          <pre class="cmd"><code data-cmd>sudo pacman -U chalkd-1.3.0-1-x86_64.pkg.tar.zst</code></pre>
+          <pre class="cmd"><code data-cmd>sudo pacman -U chalkd-1.4.0-1-x86_64.pkg.tar.zst</code></pre>
           <p class="dl-note">The package adds the Chalkd printer for you. On other distros, <a href="https://github.com/DibsCodes/chalkd#running-from-source">build from source</a>.</p>
         </article>
       </div>
